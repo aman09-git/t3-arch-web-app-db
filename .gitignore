@@ -1,0 +1,48 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Terraform plans
+*.tfplan
+*.plan
+
+# Variable files
+terraform.tfvars
+*.auto.tfvars
+
+# Sensitive files
+*.pem
+*.key
+*.crt
+
+# Local environment
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# AWS CLI
+.aws/
+
+# Backup files
+*.bak
+*.backup
+
+# env variables 
+.env
+venv/
